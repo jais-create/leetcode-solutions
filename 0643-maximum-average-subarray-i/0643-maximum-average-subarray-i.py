@@ -6,6 +6,6 @@ class Solution:
             sum+=nums[i]
         maxx=sum
         for i in range(1,len(nums)-k+1):
-            sum=sum-nums[i-1]+nums[i+k-1]
+            sum=sum-nums[i-1]+nums[k+i-1]
             maxx=max(maxx,sum)
         return maxx/k
