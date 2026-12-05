@@ -1,22 +1,23 @@
 class MinStack:
     def __init__(self):
         self.stack=[]
+        self.minstack=[]
     def push(self, value: int) -> None:
-
-        if len(self.stack)==0:
-            self.stack.append((value,value))
+        self.stack.append(value)
+        if len(self.minstack)==0:
+            self.minstack.append(value)
         else:
-            minn=min(self.stack[-1][1],value)
-            self.stack.append((value,minn))
-        
+            minn=min(self.minstack[-1],value)
+            self.minstack.append(minn)
     def pop(self) -> None:
         self.stack.pop()
+        self.minstack.pop()
     def top(self) -> int:
-        if len(self.stack)!=0:
-            return self.stack[-1][0]
+        return self.stack[-1]
+
     def getMin(self) -> int:
-        return self.stack[-1][1]
-        
+        return self.minstack[-1]
+
 
 
 # Your MinStack object will be instantiated and called as such:
