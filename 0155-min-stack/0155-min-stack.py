@@ -7,11 +7,12 @@ class MinStack:
         if len(self.minstack)==0:
             self.minstack.append(value)
         else:
-            minn=min(self.minstack[-1],value)
-            self.minstack.append(minn)
+            self.minstack.append(min(value,self.minstack[-1]))
+            return
     def pop(self) -> None:
         self.stack.pop()
-        self.minstack.pop()
+        return self.minstack.pop()
+
     def top(self) -> int:
         return self.stack[-1]
 
