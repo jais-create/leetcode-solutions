@@ -1,23 +1,25 @@
 class Solution:
     def evalRPN(self, tokens: list[str]) -> int:
-        sign="+-*/"
+        op="+-*/"
         stack=[]
         for i in range(len(tokens)):
-            if tokens[i] in sign:
+            if tokens[i] in op:
                 b=stack.pop()
                 a=stack.pop()
                 if tokens[i]=="+":
-                    c=a+b
-                    stack.append(c)
+                    t=a+b
+                    stack.append(t)
                 if tokens[i]=="-":
-                    c=a-b
-                    stack.append(c)
+                    t=a-b
+                    stack.append(t)
                 if tokens[i]=="*":
-                    c=a*b
-                    stack.append(c)
+                    t=a*b
+                    stack.append(t)
                 if tokens[i]=="/":
-                    c=int(a/b)
-                    stack.append(c)
+                    t=a/b
+                    stack.append(int(t))
             else:
-                stack.append(int(tokens[i])) 
-        return stack[-1]      
+                stack.append(int(tokens[i]))
+        return stack[-1]
+
+    
