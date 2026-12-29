@@ -4,7 +4,8 @@ class Solution:
         stack=[]
         for i in range(len(temp)):
             while stack and temp[stack[-1]]<temp[i]:
-                answer[stack.pop()]=i-stack[-1]
+                ind=stack.pop()
+                answer[ind]=i-ind
            
             stack.append(i)
         return answer
