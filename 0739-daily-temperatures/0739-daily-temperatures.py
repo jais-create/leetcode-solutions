@@ -3,12 +3,12 @@ class Solution:
         answer=[0]*(len(temp))
         stack=[]
         for i in range(len(temp)):
-            while stack and temp[i]>temp[stack[-1]]:
-                popp=stack.pop()
-                answer[popp]=(i-popp)
+            while stack and temp[stack[-1]]<temp[i]:
+                answer[stack.pop()]=i-stack[-1]
            
             stack.append(i)
         return answer
+
 
             
         
