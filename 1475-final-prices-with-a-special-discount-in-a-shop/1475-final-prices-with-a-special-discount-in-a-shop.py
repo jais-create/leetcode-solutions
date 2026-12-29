@@ -4,7 +4,7 @@ class Solution:
         stack=[]
         for i in range(len(prices)):
             while stack and prices[i]<=prices[stack[-1]]:
-                popped_indx=stack.pop()
-                answer[popped_indx]=prices[popped_indx]-prices[i]
+                ind=stack.pop()
+                answer[ind]=answer[ind]-answer[i]
             stack.append(i)
         return answer
