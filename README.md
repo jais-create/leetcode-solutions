@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/jais-create/leetcode-solutions/tree/master/0100-same-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/jais-create/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
 |  |
@@ -283,9 +284,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/jais-create/leetcode-solutions/tree/master/0100-same-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/jais-create/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/jais-create/leetcode-solutions/tree/master/0100-same-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/jais-create/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/jais-create/leetcode-solutions/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
